@@ -1,0 +1,8 @@
+{
+    "name": "InstaAI - Hinglish Chat Partner",
+    "description": "A realistic Instagram-style AI chat assistant with Boyfriend/Girlfriend modes and Hinglish personality.",
+    "requestFramePermissions": [
+        "camera",
+        "microphone"
+    ]
+}
